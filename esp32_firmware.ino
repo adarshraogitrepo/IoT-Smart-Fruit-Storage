@@ -8,12 +8,9 @@
 #include <time.h>
 
 // ---------------- WIFI ----------------
-#define WIFI_SSID "w"
-#define WIFI_PASSWORD "p"
+#include "secrets.h"  // copy secrets.example.h and fill in your values
 
 // ------------- FIREBASE ---------------
-#define API_KEY "AIzaSyDkWt-XMn1QOkkwvga024HE93qMbOj_mB8"
-#define DATABASE_URL "https://fruitfreshness-default-rtdb.asia-southeast1.firebasedatabase.app"
 
 // ---------------- DHT -----------------
 #define DHTPIN 4
